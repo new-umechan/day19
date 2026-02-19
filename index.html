@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monochrome Boids</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <canvas id="boids" aria-label="Boids simulation canvas"></canvas>
+
+    <section class="controls" aria-label="Simulation controls">
+        <h1>BOIDS</h1>
+        <label for="countRange">Count <span id="countValue">120</span></label>
+        <input id="countRange" type="range" min="20" max="250" step="1" value="120">
+
+        <label for="speedRange">Speed <span id="speedValue">1.00</span></label>
+        <input id="speedRange" type="range" min="0.50" max="2.00" step="0.01" value="1.00">
+    </section>
+
+    <script src="./main.js"></script>
+</body>
+</html>
